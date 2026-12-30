@@ -177,6 +177,73 @@ Practice is in Options, when Game type is extended.
 - **Open table:** one deck, all choices, and both cards of the dealer are open
 - **Count the hand:** ten hands to add up
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original game
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. The bet. |
+| A | Type the character that you chose. If you chose none: Go. It ends a bet, and deals after a hand. |
+| Right trigger | Go. It ends a bet, and deals after a hand. |
+| B | Stand. |
+| X | Hit. |
+| Y | Double. |
+| Left bumper | Split. |
+| Right bumper | Deal. |
+| Left trigger | Your cards. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Bet, then type a number; Clear entry; Total: what you have won or lost; The dealer's cards; What you can do now. |
+
+### Blackjack tables
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, up and down | Choose the stake. |
+| A | Deal, or go on after a round. |
+| B | Stand. |
+| X | Hit. |
+| Y | Double. |
+| Left bumper | Split. |
+| Right bumper | Surrender. |
+| Left trigger | Your cards. |
+| Right trigger | The dealer's cards. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Tokens and stake; What you can do now; How this session goes; The last three rounds, card by card. |
+
+### Count the hand
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. Type the total. |
+| A | Type the character that you chose. If you chose none: Answer. |
+| Right trigger | Answer. |
+| X | The cards again. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Blackjack`.
@@ -239,6 +306,8 @@ on Linux and macOS, but that has not been tried.
 - `handheld.py`: its keys, words and sounds
 - `game.py`: the rules of the extended tables, and the tokens
 - `tables.py`: their keys, words and sounds
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `cards.py`: cards: the deck, their names and how they look
 - `vfd.py`: the look of the pocket card games
